@@ -4,9 +4,9 @@
 --use database tvshows	Use tvshows;
 --create tables join2_genchan*;
     > hive> create table join2_genchan_a(tvshow string,channel string)
-    > row format delimited
-    > fields terminated by ','
-    > stored as textfile;
+    >row format delimited
+     fields terminated by ','
+     stored as textfile;
 
 
     > hive> create table join2_genchan_b(tvshow string,channel string)
