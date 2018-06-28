@@ -3,10 +3,5 @@
 `on d.tvshow = tv.tvshow `
 `where tv.channel = 'ABC';`
 
+# 1,115,974
 
-### Job 0: Map: 6  Reduce: 1   Cumulative CPU: 8.89 sec   HDFS Read: 114495 HDFS Write: 117 SUCCESS
-### Job 1: Map: 1  Reduce: 1   Cumulative CPU: 1.75 sec   HDFS Read: 484 HDFS Write: 8 SUCCESS
-### Total MapReduce CPU Time Spent: 10 seconds 640 msec
-OK
-1,115,974
-Time taken: 54.462 seconds
