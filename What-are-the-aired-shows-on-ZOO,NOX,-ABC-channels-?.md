@@ -1,0 +1,65 @@
+`Select tv.channel, tv.tvshow from (select a.tvshow, a.channel from join2_genchan_a a  union all select b.tvshow, b.channel from join2_genchan_b b union all select c.tvshow, c.channel from join2_genchan_c c) tv `
+`where tv.channel in ('ZOO','NOX','ABC')`
+
+1. NOX	PostModern_Sports
+1. NOX	Hourly_Talking
+1. NOX	Baked_Cooking
+1. NOX	Hot_Cooking
+1. NOX	Loud_Sports
+1. NOX	Almost_Show
+1. NOX	Cold_News
+1. NOX	Dumb_Cooking
+1. NOX	Surreal_Talking
+1. NOX	PostModern_Talking
+1. NOX	Hourly_Show
+1. NOX	Baked_Talking
+1. NOX	Hot_Talking
+1. NOX	Loud_Talking
+1. NOX	Almost_Games
+1. NOX	Cold_Sports
+1. NOX	Dumb_Talking
+1. NOX	Surreal_Cooking
+1. NOX	PostModern_Cooking
+1. NOX	Hourly_Games
+1. NOX	Baked_Show
+1. NOX	Hot_Show
+1. NOX	Loud_Cooking
+1. NOX	Almost_News
+1. NOX	Cold_Talking
+1. NOX	Dumb_Show
+1. NOX	Surreal_Talking
+1. NOX	PostModern_Talking
+1. NOX	Hourly_News
+1. NOX	Baked_Games
+1. NOX	Hot_Games
+1. NOX	Loud_Talking
+1. NOX	Almost_Sports
+1. NOX	Cold_Cooking
+1. NOX	Dumb_Games
+1. NOX	Surreal_Show
+1. NOX	PostModern_Show
+1. NOX	Hourly_Sports
+1. NOX	Baked_News
+1. NOX	Hot_News
+1. ABC	Almost_Show
+1. ABC	Hourly_Cooking
+1. ABC	Hot_Show
+1. ABC	Baked_Games
+1. ABC	Dumb_Talking
+1. ABC	PostModern_Games
+1. ABC	Surreal_News
+1. ABC	Loud_Show
+1. ABC	Cold_News
+1. ABC	Almost_Games
+1. ABC	Hourly_Talking
+1. ABC	Hot_Games
+1. ABC	Baked_News
+1. ABC	Dumb_Show
+1. ABC	PostModern_News
+1. ABC	Surreal_Sports
+1. ABC	Loud_Games
+1. ABC	Cold_Sports
+1. ABC	Almost_News
+1. ABC	Hourly_Show
+1. Time taken: 19.062 seconds
+
